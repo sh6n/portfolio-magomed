@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Magomed Yakhoutov — Étudiant en BTS SIO SLAM à Quimper. Développement web, communication numérique, IoT.">
+  <meta name="author" content="Magomed Yakhoutov">
+  <meta name="theme-color" content="#0d0d14">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230d0d14'/><text x='50' y='68' font-family='Syne,sans-serif' font-size='42' font-weight='800' fill='%2300e5ff' text-anchor='middle'>MY</text></svg>">
+  <title>Magomed Yakhoutov — Portfolio BTS SIO</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    if (history.scrollRestoration) history.scrollRestoration = 'manual';
+    window.addEventListener('beforeunload', () => window.scrollTo(0, 0));
+  </script>
+</head>
+<body>
+
+  <!-- Fond animé -->
+  <div class="bg">
+    <div class="bg-mesh"></div>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-orb bg-orb-3"></div>
+    <canvas class="bg-particles" id="bgCanvas"></canvas>
+  </div>
+
+  <!-- ============= NAV ============= -->
+  <header class="nav" id="mainNav">
+    <a href="#top" class="nav-logo" aria-label="Accueil">
+      <div class="logo-badge">MY</div>
+      <span class="logo-name">Magomed</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">À propos</a>
+      <a href="#work">Projets</a>
+      <a href="#skills">Compétences</a>
+      <a href="#experience">Parcours</a>
+      <a href="#veille">Veille</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="mailto:magomedyakh.95@gmail.com" class="nav-cta">
+      Me contacter
+      <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+
+    <button class="nav-burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+
+    <!-- ============= HERO ============= -->
+    <section class="hero">
+      <div class="hero-left">
+        <div class="hero-eyebrow fade-up" style="--d:0">
+          <span class="status-dot"></span>
+          Disponible · Quimper, Bretagne
+        </div>
+
+        <h1 class="hero-h1 fade-up" style="--d:80">
+          <span class="h1-line">Bonjour, je suis</span>
+          <span class="h1-name">Magomed<br><em>Yakhoutov</em></span>
+        </h1>
+
+        <p class="hero-desc fade-up" style="--d:200">
+          Étudiant en <strong>BTS SIO option SLAM</strong> au Lycée Chaptal de Quimper.
+          Développeur web, communicant numérique et passionné par les objets connectés
+          et l'intelligence artificielle.
+        </p>
+
+        <div class="hero-btns fade-up" style="--d:320">
+          <a href="#work" class="btn btn-accent">
+            Voir mes projets
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            Me contacter
+          </a>
+        </div>
+
+        <div class="hero-chips fade-up" style="--d:400">
+          <span class="chip">📍 Quimper</span>
+          <span class="chip">🎓 BTS SIO · SLAM</span>
+          <span class="chip">📅 2024 — 2026</span>
+        </div>
+      </div>
+
+      <div class="hero-right fade-up" style="--d:160">
+        <div class="hex-obj">
+          <div class="hex-ring hex-ring-1"></div>
+          <div class="hex-ring hex-ring-2"></div>
+          <div class="hex-ring hex-ring-3"></div>
+          <div class="hex-core">
+            <span>MY</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>HTML</span><span>/</span><span>CSS</span><span>/</span>
+        <span>JavaScript</span><span>/</span><span>PHP</span><span>/</span>
+        <span>Python</span><span>/</span><span>MySQL</span><span>/</span>
+        <span>Git</span><span>/</span><span>Figma</span><span>/</span>
+        <span>IoT</span><span>/</span><span>IA</span><span>/</span>
+        <span>GLPI</span><span>/</span><span>Canva</span><span>/</span>
+        <span>HTML</span><span>/</span><span>CSS</span><span>/</span>
+        <span>JavaScript</span><span>/</span><span>PHP</span><span>/</span>
+        <span>Python</span><span>/</span><span>MySQL</span><span>/</span>
+        <span>Git</span><span>/</span><span>Figma</span><span>/</span>
+        <span>IoT</span><span>/</span><span>IA</span><span>/</span>
+        <span>GLPI</span><span>/</span><span>Canva</span><span>/</span>
+      </div>
+    </div>
+
+    <!-- ============= ABOUT ============= -->
+    <section id="about" class="section">
+      <div class="s-label fade-up">
+        <span class="s-num">01</span>
+        <span class="s-tag">À propos</span>
+      </div>
+
+      <div class="about-wrap">
+        <div class="about-left fade-up">
+          <h2 class="s-title">
+            Étudiant en BTS SIO,<br>
+            <span class="accent-text">curieux, créatif</span><br>
+            et orienté solutions.
+          </h2>
+        </div>
+        <div class="about-right fade-up" style="--d:100">
+          <p>
+            J'ai 21 ans et je vis à Quimper. Passionné par le numérique depuis le lycée,
+            j'ai choisi le BTS SIO option SLAM au Lycée Chaptal pour me former au
+            développement web, aux bases de données et à la gestion des systèmes d'information.
+          </p>
+          <p>
+            Lors de mes deux stages chez <strong>Monsieur Cyberman</strong> à Redon,
+            j'ai pu toucher à des missions très variées : communication numérique,
+            amélioration de site web, support client et SAV informatique. 
+            En dehors du code, je m'intéresse de près à l'IoT et à l'intelligence artificielle.
+          </p>
+
+          <div class="about-kpis">
+            <div class="kpi">
+              <div class="kpi-val">2</div>
+              <div class="kpi-lab">Stages réalisés</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-val">8+</div>
+              <div class="kpi-lab">Projets</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-val">421</div>
+              <div class="kpi-lab">Score Pix</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-val">2</div>
+              <div class="kpi-lab">Ans de formation</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= PROJETS ============= -->
+    <section id="work" class="section">
+      <div class="s-label fade-up">
+        <span class="s-num">02</span>
+        <span class="s-tag">Projets</span>
+      </div>
+
+      <h2 class="s-title fade-up">
+        Mes <span class="accent-text">réalisations</span> —<br>
+        formation & stages.
+      </h2>
+
+      <div class="filter-bar fade-up" id="filters">
+        <button class="filt active" data-f="all">Tous</button>
+        <button class="filt" data-f="formation">Formation</button>
+        <button class="filt" data-f="cyberman">M. Cyberman</button>
+      </div>
+
+      <div class="projects-grid" id="projects">
+
+        <a class="pcard pcard-wide" data-cat="cyberman" href="#experience">
+          <div class="pcard-badge badge-cyber">Monsieur Cyberman</div>
+          <div class="pcard-num">01</div>
+          <h3 class="pcard-title">Amélioration du site web</h3>
+          <p class="pcard-date">2024 – 2026 · Redon (35)</p>
+          <p class="pcard-desc">Participation active à l'amélioration et la mise à jour du site web de l'entreprise : refonte de pages, ajout de contenu et optimisation de l'expérience utilisateur.</p>
+          <div class="pcard-tags"><span>HTML</span><span>CSS</span><span>Web</span></div>
+          <div class="pcard-arrow">↗</div>
+        </a>
+
+        <a class="pcard pcard-wide" data-cat="cyberman" href="#experience">
+          <div class="pcard-badge badge-cyber">Monsieur Cyberman</div>
+          <div class="pcard-num">02</div>
+          <h3 class="pcard-title">Communication & image numérique</h3>
+          <p class="pcard-date">2024 – 2026 · Redon (35)</p>
+          <p class="pcard-desc">Création d'affiches publicitaires et supports visuels pour renforcer l'image de l'entreprise. Conception de contenus marketing sur Canva pour les réseaux sociaux et l'affichage en magasin.</p>
+          <div class="pcard-tags"><span>Canva</span><span>Communication</span><span>Design</span></div>
+          <div class="pcard-arrow">↗</div>
+        </a>
+
+        <a class="pcard" data-cat="cyberman" href="#experience">
+          <div class="pcard-badge badge-cyber">Monsieur Cyberman</div>
+          <div class="pcard-num">03</div>
+          <h3 class="pcard-title">SAV & support client Office</h3>
+          <p class="pcard-date">2024 – 2026 · Redon (35)</p>
+          <p class="pcard-desc">Prise en charge des appels SAV : installation d'Office à distance pour les clients en difficulté, accompagnement téléphonique et résolution d'incidents.</p>
+          <div class="pcard-tags"><span>Helpdesk</span><span>Office 365</span><span>SAV</span></div>
+          <div class="pcard-arrow">↗</div>
+        </a>
+
+        <a class="pcard" data-cat="formation" href="#top">
+          <div class="pcard-badge badge-form">Formation</div>
+          <div class="pcard-num">04</div>
+          <h3 class="pcard-title">Création de ce portfolio</h3>
+          <p class="pcard-date">2025 — En cours</p>
+          <p class="pcard-desc">Conception et développement d'un portfolio personnel pour l'épreuve E5 du BTS SIO — vitrine de mon parcours, de mes compétences et de mes projets.</p>
+          <div class="pcard-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <div class="pcard-arrow">↗</div>
+        </a>
+
+        <a class="pcard" data-cat="formation" href="#veille">
+          <div class="pcard-badge badge-form">Formation</div>
+          <div class="pcard-num">05</div>
+          <h3 class="pcard-title">Veille technologique IoT & IA</h3>
+          <p class="pcard-date">Janvier 2025 — En cours</p>
+          <p class="pcard-desc">Veille régulière sur les objets connectés et l'intelligence artificielle : évolutions, sécurité, usages professionnels et impact sociétal.</p>
+          <div class="pcard-tags"><span>Veille</span><span>IoT</span><span>IA</span></div>
+          <div class="pcard-arrow">↗</div>
+        </a>
+
+        <a class="pcard" data-cat="formation" href="#">
+          <div class="pcard-badge badge-form">Formation</div>
+          <div class="pcard-num">06</div>
+          <h3 class="pcard-title">Gestion de tickets GLPI</h3>
+          <p class="pcard-date">Mai — Juin 2025</p>
+          <p class="pcard-desc">Prise en main de GLPI pour collecter, suivre et orienter les demandes utilisateurs. Simulation de helpdesk en environnement de formation.</p>
+          <div class="pcard-tags"><span>GLPI</span><span>Incidents</span><span>Suivi</span></div>
+          <div class="pcard-arrow">↗</div>
+        </a>
+
+        <a class="pcard" data-cat="formation" href="#">
+          <div class="pcard-badge badge-form">Formation</div>
+          <div class="pcard-num">07</div>
+          <h3 class="pcard-title">Blog de cinéma</h3>
+          <p class="pcard-date">Janvier — Février 2025</p>
+          <p class="pcard-desc">Création d'un blog dédié au cinéma : conception, développement, mise en ligne et gestion en mode projet.</p>
+          <div class="pcard-tags"><span>Web</span><span>Mode projet</span></div>
+          <div class="pcard-arrow">↗</div>
+        </a>
+
+        <a class="pcard" data-cat="formation" href="#">
+          <div class="pcard-badge badge-form">Formation</div>
+          <div class="pcard-num">08</div>
+          <h3 class="pcard-title">Création d'un site web — Kafkerin</h3>
+          <p class="pcard-date">Mai — Juin 2025</p>
+          <p class="pcard-desc">Conception du site Kafkerin : valorisation d'image, mise à disposition d'un service et travail collaboratif en mode projet.</p>
+          <div class="pcard-tags"><span>Mode projet</span><span>Service IT</span><span>Web</span></div>
+          <div class="pcard-arrow">↗</div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ============= COMPÉTENCES ============= -->
+    <section id="skills" class="section">
+      <div class="s-label fade-up">
+        <span class="s-num">03</span>
+        <span class="s-tag">Compétences</span>
+      </div>
+
+      <h2 class="s-title fade-up">
+        Ma <span class="accent-text">stack technique</span><br>& mes outils.
+      </h2>
+
+      <div class="skills-grid">
+        <div class="scard fade-up">
+          <div class="scard-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Développement web</h3>
+          <div class="stags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+            <span>PHP</span><span>Python</span>
+          </div>
+        </div>
+
+        <div class="scard fade-up" style="--d:60">
+          <div class="scard-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3>Bases de données</h3>
+          <div class="stags">
+            <span>MySQL</span><span>SQL</span><span>PostgreSQL</span>
+          </div>
+        </div>
+
+        <div class="scard fade-up" style="--d:120">
+          <div class="scard-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Outils & Design</h3>
+          <div class="stags">
+            <span>Canva</span><span>Figma</span><span>Git</span>
+            <span>GitHub</span><span>VS Code</span>
+          </div>
+        </div>
+
+        <div class="scard fade-up" style="--d:180">
+          <div class="scard-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Support & Réseau</h3>
+          <div class="stags">
+            <span>GLPI</span><span>Office 365</span><span>SAV</span>
+            <span>Cisco PT</span><span>VirtualBox</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= PARCOURS ============= -->
+    <section id="experience" class="section">
+      <div class="s-label fade-up">
+        <span class="s-num">04</span>
+        <span class="s-tag">Parcours</span>
+      </div>
+
+      <h2 class="s-title fade-up">
+        Stages, formation &<br>
+        <span class="accent-text">résultats concrets</span>.
+      </h2>
+
+      <a href="assets/docs/tableau-synthese-E5.pdf" target="_blank" rel="noopener" class="doc-cta fade-up">
+        <div class="doc-cta-left">
+          <span class="doc-cta-label">Document E5</span>
+          <span class="doc-cta-title">Tableau de Synthèse des Réalisations Professionnelles</span>
+          <span class="doc-cta-sub">Toutes mes activités et compétences validées · BTS SIO SLAM Session 2026</span>
+        </div>
+        <div class="doc-cta-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 3h7v7M21 3l-9 9M19 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h6"/></svg>
+        </div>
+      </a>
+
+      <div class="timeline">
+
+        <div class="tl-entry fade-up">
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <div class="tl-meta">
+              <span class="tl-date">2025 – 2026 · 6 semaines</span>
+              <span class="badge-stage">Stage 2</span>
+            </div>
+            <h3 class="tl-org">Monsieur Cyberman</h3>
+            <p class="tl-role">Communication numérique, web & SAV — Redon (35600)</p>
+            <p class="tl-desc">
+              Deuxième stage dans cette enseigne spécialisée en informatique.
+              Missions étendues : création d'affiches publicitaires, amélioration continue du site web,
+              et prise en charge du SAV téléphonique (installation d'Office à distance pour les clients).
+            </p>
+            <div class="tl-chips">
+              <span>Communication</span><span>Canva</span><span>HTML/CSS</span><span>SAV</span><span>Office 365</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-entry fade-up">
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <div class="tl-meta">
+              <span class="tl-date">2024 – 2025 · 6 semaines</span>
+              <span class="badge-stage">Stage 1</span>
+            </div>
+            <h3 class="tl-org">Monsieur Cyberman</h3>
+            <p class="tl-role">Découverte des missions IT & image numérique — Redon (35600)</p>
+            <p class="tl-desc">
+              Premier stage en entreprise chez ce revendeur et réparateur informatique.
+              Découverte des missions de communication numérique, création de premiers supports visuels,
+              et initiation au support client.
+            </p>
+            <div class="tl-chips">
+              <span>Support</span><span>Communication</span><span>Web</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-entry fade-up">
+          <div class="tl-dot tl-dot-edu"></div>
+          <div class="tl-body">
+            <div class="tl-meta">
+              <span class="tl-date">2024 — 2026</span>
+              <span class="badge-edu">Formation</span>
+            </div>
+            <h3 class="tl-org">BTS SIO · Option SLAM</h3>
+            <p class="tl-role">Lycée Chaptal — Quimper (29)</p>
+            <p class="tl-desc">Solutions Logicielles et Applications Métiers. Développement web, bases de données, cybersécurité, réseau et gestion de projet.</p>
+          </div>
+        </div>
+
+        <div class="tl-entry fade-up">
+          <div class="tl-dot tl-dot-edu"></div>
+          <div class="tl-body">
+            <div class="tl-meta">
+              <span class="tl-date">2021 — 2024</span>
+              <span class="badge-edu">Formation</span>
+            </div>
+            <h3 class="tl-org">Baccalauréat Général</h3>
+            <p class="tl-role">Lycée — Quimper (29)</p>
+            <p class="tl-desc">Diplôme obtenu, spécialités incluant des matières scientifiques et numériques.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============= VEILLE ============= -->
+    <section id="veille" class="section">
+      <div class="s-label fade-up">
+        <span class="s-num">05</span>
+        <span class="s-tag">Veille</span>
+      </div>
+
+      <h2 class="s-title fade-up">
+        Veille <span class="accent-text">technologique</span>
+      </h2>
+      <p class="s-intro fade-up">
+        Suivi régulier et bimestriel sur deux thématiques d'actualité dans le numérique :
+        les <strong>objets connectés (IoT)</strong> et l'<strong>intelligence artificielle (IA)</strong>.
+        Des sujets en plein essor, directement liés aux métiers du développement et des systèmes d'information.
+      </p>
+
+      <!-- Bloc hero veille -->
+      <div class="veille-banner fade-up">
+        <div class="vb-left">
+          <span class="vb-tag">Sujet de veille</span>
+          <h3 class="vb-title">IoT & Intelligence Artificielle</h3>
+          <p class="vb-desc">
+            L'IoT transforme notre quotidien (maison connectée, industrie 4.0, santé…)
+            tandis que l'IA révolutionne les pratiques professionnelles et personnelles.
+            Suivi sur 2 ans des innovations, risques, réglementations et bonnes pratiques.
+          </p>
+          <div class="vb-stats">
+            <div class="vb-stat"><span class="vb-val">10</span><span class="vb-lab">Périodes</span></div>
+            <div class="vb-sep"></div>
+            <div class="vb-stat"><span class="vb-val">20+</span><span class="vb-lab">Articles analysés</span></div>
+            <div class="vb-sep"></div>
+            <div class="vb-stat"><span class="vb-val">2 ans</span><span class="vb-lab">Sept 2024 → Mai 2026</span></div>
+          </div>
+        </div>
+        <div class="vb-right">
+          <div class="vb-icon-grid">
+            <div class="vb-icon-cell">📡</div>
+            <div class="vb-icon-cell">🤖</div>
+            <div class="vb-icon-cell">🔒</div>
+            <div class="vb-icon-cell">💡</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline navigation -->
+      <div class="vt-nav fade-up">
+        <button class="vt-btn" id="vtPrev">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="vt-scroll" id="vtTrack">
+          <button class="vt-pill active" data-period="0"><span class="vt-n">1</span><span class="vt-d">Sept – Oct 2024</span></button>
+          <button class="vt-pill" data-period="1"><span class="vt-n">2</span><span class="vt-d">Nov – Déc 2024</span></button>
+          <button class="vt-pill" data-period="2"><span class="vt-n">3</span><span class="vt-d">Jan – Fév 2025</span></button>
+          <button class="vt-pill" data-period="3"><span class="vt-n">4</span><span class="vt-d">Mars – Avr 2025</span></button>
+          <button class="vt-pill" data-period="4"><span class="vt-n">5</span><span class="vt-d">Mai – Juin 2025</span></button>
+          <button class="vt-pill" data-period="5"><span class="vt-n">6</span><span class="vt-d">Juil – Août 2025</span></button>
+          <button class="vt-pill" data-period="6"><span class="vt-n">7</span><span class="vt-d">Sept – Oct 2025</span></button>
+          <button class="vt-pill" data-period="7"><span class="vt-n">8</span><span class="vt-d">Nov – Déc 2025</span></button>
+          <button class="vt-pill" data-period="8"><span class="vt-n">9</span><span class="vt-d">Jan – Fév 2026</span></button>
+          <button class="vt-pill" data-period="9"><span class="vt-n">10</span><span class="vt-d">Mars – Mai 2026</span></button>
+        </div>
+        <button class="vt-btn" id="vtNext">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <div class="veille-content fade-up" id="veilleContent">
+        <div class="vc-head">
+          <span class="vc-tag" id="vcTag">Période 1</span>
+          <h3 class="vc-title" id="vcTitle">Septembre – Octobre 2024</h3>
+          <p class="vc-summary" id="vcSummary"></p>
+        </div>
+        <div class="vc-articles" id="vcArticles"></div>
+      </div>
+
+      <!-- Conclusion -->
+      <div class="veille-conclu fade-up">
+        <div class="vcl-header">
+          <div class="vcl-icon">✅</div>
+          <h3>Conclusion de la veille (2024 – 2026)</h3>
+        </div>
+        <p>
+          En deux ans de veille, l'IoT et l'IA ont profondément évolué : généralisation des assistants
+          IA dans les outils du quotidien, explosion des objets connectés dans l'industrie et la maison,
+          et montée des enjeux de <strong>sécurité et de confidentialité</strong> des données.
+        </p>
+        <p>
+          En tant que futur développeur SLAM, je retiens que ces technologies doivent être
+          <strong>intégrées dès la conception</strong> avec une approche <em>security by design</em> :
+          chiffrement des flux IoT, contrôle des accès, et respect du RGPD pour les systèmes IA
+          traitant des données personnelles.
+        </p>
+      </div>
+
+      <!-- Sources -->
+      <div class="veille-sources fade-up">
+        <span class="sources-lbl">Sources suivies</span>
+        <div class="sources-wrap">
+          <a href="https://www.cnil.fr/" target="_blank" rel="noopener">CNIL</a>
+          <a href="https://www.lemondeinformatique.fr/" target="_blank" rel="noopener">Le Monde Informatique</a>
+          <a href="https://www.numerama.com/" target="_blank" rel="noopener">Numerama</a>
+          <a href="https://www.usine-digitale.fr/" target="_blank" rel="noopener">Usine Digitale</a>
+          <a href="https://www.01net.com/" target="_blank" rel="noopener">01net</a>
+          <a href="https://www.frandroid.com/" target="_blank" rel="noopener">Frandroid</a>
+          <a href="https://www.silicon.fr/" target="_blank" rel="noopener">Silicon.fr</a>
+          <a href="https://openai.com/news/" target="_blank" rel="noopener">OpenAI Blog</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= CERTIFICATIONS ============= -->
+    <section id="certifications" class="section">
+      <div class="s-label fade-up">
+        <span class="s-num">06</span>
+        <span class="s-tag">Certifications</span>
+      </div>
+
+      <h2 class="s-title fade-up">
+        Ma <span class="accent-text">certification</span> Pix
+      </h2>
+
+      <div class="cert-wrap fade-up">
+        <article class="cert-card cert-gold">
+          <div class="cert-hex">
+            <span class="ch-top">PIX</span>
+            <span class="ch-score">421</span>
+            <span class="ch-total">895</span>
+            <span class="ch-level">Indépendant 2</span>
+          </div>
+          <div class="cert-info">
+            <div class="cert-title">Certification Pix · Niveau Indépendant 2</div>
+            <div class="cert-date">Délivrée le 17 décembre 2025</div>
+            <ul class="cert-details">
+              <li><span class="cd-key">Centre</span><span class="cd-val">Lycée Chaptal, Quimper</span></li>
+              <li><span class="cd-key">Code de vérification</span><span class="cd-val">P-TX2DQ3CW</span></li>
+              <li><span class="cd-key">Score obtenu</span><span class="cd-val">421 / 895 points certifiés</span></li>
+            </ul>
+            <p class="cert-note">
+              Niveau <strong>Indépendant 2</strong> : maîtrise des situations courantes du numérique,
+              stratégie de recherche d'information, outils collaboratifs, pratiques sécurisées
+              et gestion des données personnelles.
+            </p>
+            <a href="https://app.pix.fr/verification-certificat?code=P-TX2DQ3CW" target="_blank" rel="noopener" class="cert-verify">
+              Vérifier l'authenticité
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============= CONTACT ============= -->
+    <section id="contact" class="section">
+      <div class="s-label fade-up">
+        <span class="s-num">07</span>
+        <span class="s-tag">Contact</span>
+      </div>
+
+      <div class="contact-box fade-up">
+        <h2 class="contact-title">
+          Une opportunité,<br>
+          <span class="accent-text">un projet, une question ?</span>
+        </h2>
+        <p class="contact-sub">
+          Je suis ouvert aux opportunités professionnelles, aux projets web
+          et à toute collaboration dans le domaine du numérique.
+        </p>
+        <div class="contact-main">
+          <a href="mailto:magomedyakh.95@gmail.com" class="btn btn-accent btn-lg">
+            magomedyakh.95@gmail.com
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+        <div class="contact-socials">
+          <a href="mailto:magomedyakh.95@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="17" height="17"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/></svg>
+            Email
+          </a>
+          <a href="#top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="17" height="17"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 8h.01M8.5 8.5l7 7M8.5 15.5l7-7"/></svg>
+            Quimper, FR
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============= FOOTER ============= -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-badge logo-badge-sm">MY</div>
+        <div>
+          <div class="footer-name">Magomed Yakhoutov</div>
+          <div class="footer-sub">Quimper · BTS SIO SLAM · 2026</div>
+        </div>
+      </div>
+      <nav class="footer-nav">
+        <a href="#about">À propos</a>
+        <a href="#work">Projets</a>
+        <a href="#veille">Veille</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Magomed Yakhoutov</span>
+      <span>Conçu & développé à Quimper · HTML / CSS / JS</span>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
